@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v1.1.2
 - name: andrewrothstein.hashi
-  version: v1.1.1
+  src: https://github.com/andrewrothstein/ansible-hashi.git
+  scm: git
+  version: 20686240b3a0882fa9a0b2064e4ecd2944bbb95b
