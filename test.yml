@@ -1,6 +1,8 @@
 ---
 - name: Testing andrewrothstein.terraform
   hosts: all
+  vars:
+    hashi_require_pinned_checksums: true
   tasks:
     - name: Installing andrewrothstein.terraform
       ansible.builtin.include_role:

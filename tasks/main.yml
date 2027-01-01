@@ -7,3 +7,4 @@
       - name: '{{ terraform_app.name | default("terraform") }}'
         ver: '{{ terraform_app.ver | default(terraform_ver) }}'
         meta: '{{ terraform_app.meta | default("") }}'
+        checksums: '{{ terraform_app.checksums | default(terraform_checksums) }}'
