@@ -1,6 +1,10 @@
 ---
 name: build
 'on': push
+permissions:
+  contents: read
+  packages: write
+  security-events: write
 jobs:
   dagger-ansible-test-role:
     uses: andrewrothstein/docker-ansible/.github/workflows/dagger-ansible-test-role.yml@develop

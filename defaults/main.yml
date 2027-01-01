@@ -1,2 +1,20 @@
 ---
-terraform_ver: 1.17.2
+terraform_ver: 1.17.3
+# signed by HashiCorp; printed by dl-checksum.sh in the andrewrothstein.hashi role
+terraform_checksums:
+  # https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_SHA256SUMS
+  '1.17.2':
+    darwin_amd64: sha256:66b472dcc36cf770d83757ed4d002c476174842c05c68637b40a7e99519cf3e1
+    darwin_arm64: sha256:da0c7ef278a911347862758e7573a5907365e66485c2637cf5c217c5e227992e
+    linux_amd64: sha256:e6f16b2f0b137ee5729caa8c4e79a3bae4ee261acd198a1fcfa8584a6296605b
+    linux_arm64: sha256:858e08c181a76b6b223e8c767a8e983922eebe2d062db949a2de66ce040c368c
+    windows_amd64: sha256:2244b7a379ea8c4b224a2eab411b7288f41ef36316fca27ae4b51b1cf2a53024
+    windows_arm64: sha256:4b614fe5aacfe76f6b167c9caad19358a505a601ade0ed25c664fb8ab6f1df19
+  # https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_SHA256SUMS
+  '1.17.3':
+    darwin_amd64: sha256:f5dc415ff9368b0856f3c97c90191bf4715f9f9cfcbd6e9c9926515cd1f9f2c4
+    darwin_arm64: sha256:1ec818694f4905a016f34daf131ea6e8a058d1c8fb031eca3b63a19d1f22d184
+    linux_amd64: sha256:c020da3e2b9e6ab1484119034bfe4233aa2b1669fc10e2455edded020ccd0510
+    linux_arm64: sha256:f776c79bfd8ab9c2ddef36a2a2c27b8b44f9cd0ab56f7e6ce1e39e5884a985db
+    windows_amd64: sha256:21755094fca331f6e29c07f8cb43fbf2827416ed35798eea32fcf6dade10b1b9
+    windows_arm64: sha256:c0479d8ce1292f3b49c44461ebf0e161cd0f5552518212be3dd02ab6be754e1f
